@@ -247,11 +247,13 @@ On the free CPU tier, model inference is slow (translation can take tens of seco
 
 ## Limitations & Future Work
 
-| Area               | Current state                          | Possible improvement                      |
-| ------------------ | -------------------------------------- | ----------------------------------------- |
-| Yoruba ASR         | Functional, weaker on tones/diacritics | More balanced Yoruba training data        |
-| Inference speed    | Slow on free CPU tier                  | GPU hosting or 600M translation model     |
-| English → Nigerian | Weaker than reverse direction          | Fine-tune NLLB on this direction          |
-| Languages          | 3 Nigerian + English                   | Add more Nigerian languages (e.g. Pidgin) |
+| Area               | Current state                                                  | Possible improvement                                         |
+| ------------------ | -------------------------------------------------------------- | ------------------------------------------------------------ |
+| Tonal accuracy     | Tone marks can drop, esp. in noisy audio (seen most in Yoruba) | Systematic eval across languages + noise; more balanced data |
+| Inference speed    | Slow on free CPU tier                                          | GPU hosting or 600M translation model                        |
+| English → Nigerian | Weaker than reverse direction                                  | Fine-tune NLLB on this direction                             |
+| Languages          | 3 Nigerian + English                                           | Add more Nigerian languages (e.g. Pidgin)                    |
+
+A note on tonal accuracy: Nigerian languages rely on tone marks and diacritics that can be dropped during transcription, particularly in noisy recording conditions. This was most noticeable in Yoruba testing so far, but it has not yet been systematically measured across all three languages or across quiet versus noisy audio — that evaluation is planned future work.
 
 The model development journey — particularly the v3b vs v4 comparison — demonstrates a central finding: for low-resource speech tasks, **data quality and balance, combined with adequate epochs, mattered more than raw data volume.**
