@@ -2,7 +2,7 @@
 
 A FastAPI backend that powers speech recognition and translation for three Nigerian languages — **Hausa, Yoruba, and Igbo** — plus English. It transcribes voice to text with fine-tuned Whisper models and translates between languages with Meta's NLLB-200. Deployed on Hugging Face Spaces with a permanent public endpoint.
 
-> **Mobile app:** This backend serves the [Naija Translator mobile app](https://github.com/Prosper700/naija-asr-app). See that repo for the React Native client.
+> **Mobile app:** This backend serves the [Naija Translator mobile app](https://github.com/codeLumi/naija-asr-app). See that repo for the React Native client.
 
 ## Features
 
@@ -132,7 +132,7 @@ app/
 
 ```bash
 # Clone the repo
-git clone  git clone https://github.com/Prosper700/naija-asr-backend.git
+git clone https://github.com/codeLumi/naija-asr-backend.git
 cd naija-asr-backend
 
 # Create a virtual environment
@@ -176,7 +176,7 @@ To deploy your own copy:
 
 ## Limitations & Future Work
 
-- **Yoruba ASR** is functional but less accurate than Hausa/Igbo, particularly on tonal diacritics — a known challenge addressable with more balanced Yoruba training data.
+- **Tonal accuracy** — Nigerian languages use tone marks and diacritics that can be dropped during transcription, particularly in noisy conditions. This was most noticeable in Yoruba testing; systematic evaluation across languages and audio conditions is future work.
 - **CPU inference is slow.** Switching the translation model to `facebook/nllb-200-distilled-600M` or running on GPU significantly improves latency.
 - **English → Nigerian translation** quality is weaker than the reverse direction and could benefit from fine-tuning.
 
