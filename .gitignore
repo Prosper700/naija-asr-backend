@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+*.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Hugging Face cache
+.cache/
+~/.cache/huggingface/
+
+# Model checkpoints (if any saved locally)
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Logs
+*.log
+logs/
+
+# Test artifacts
+tests/test_audio/*.wav
+tests/test_audio/*.mp3
+!tests/test_audio/README.md
+
+# OS
+Thumbs.db
