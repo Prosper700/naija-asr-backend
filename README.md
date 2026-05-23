@@ -2,7 +2,7 @@
 
 A FastAPI backend that powers speech recognition and translation for three Nigerian languages — **Hausa, Yoruba, and Igbo** — plus English. It transcribes voice to text with fine-tuned Whisper models and translates between languages with Meta's NLLB-200. Deployed on Hugging Face Spaces with a permanent public endpoint.
 
-> **Mobile app:** This backend serves the [Naija Translator mobile app](https://github.com/codeLumi/naija-asr-app). See that repo for the React Native client.
+> **Mobile app:** This backend serves the [Naija Translator mobile app](https://github.com/Prosper700/naija-asr-app). See that repo for the React Native client.
 
 ## Features
 
@@ -132,7 +132,7 @@ app/
 
 ```bash
 # Clone the repo
-git clone https://github.com/codeLumi/naija-asr-backend.git
+git clone  git clone https://github.com/Prosper700/naija-asr-backend.git
 cd naija-asr-backend
 
 # Create a virtual environment
